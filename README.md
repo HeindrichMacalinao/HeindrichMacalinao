@@ -77,8 +77,8 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
       <sub><b>Android Studio</b></sub>
     </td>
     <td align="center" width="90">
-      <a href="#top"><img src="assets/icons/vscode.svg" width="40" height="40" alt="VS Code" /></a><br />
-      <sub><b>VS Code</b></sub>
+      <a href="#top"><img src="https://cdn.simpleicons.org/mysql/B026FF" width="40" height="40" alt="MySQL" /></a><br />
+      <sub><b>MySQL</b></sub>
     </td>
     <td align="center" width="90">
       <a href="#top"><img src="https://cdn.simpleicons.org/git/B026FF" width="40" height="40" alt="Git" /></a><br />
@@ -118,13 +118,27 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
       <a href="#top"><img src="https://cdn.simpleicons.org/jupyter/B026FF" width="40" height="40" alt="Jupyter" /></a><br />
       <sub><b>Jupyter</b></sub>
     </td>
-    <td align="center" width="90">
-      <a href="#top"><img src="https://cdn.simpleicons.org/oracle/B026FF" width="40" height="40" alt="Oracle Cloud" /></a><br />
-      <sub><b>Oracle Cloud</b></sub>
-    </td>
+  </tr>
+  <tr>
     <td align="center" width="90">
       <a href="#top"><img src="https://cdn.simpleicons.org/googlegemini/B026FF" width="40" height="40" alt="Gemini" /></a><br />
       <sub><b>Gemini</b></sub>
+    </td>
+    <td align="center" width="90">
+      <a href="#top"><img src="https://cdn.simpleicons.org/react/B026FF" width="40" height="40" alt="React" /></a><br />
+      <sub><b>React</b></sub>
+    </td>
+    <td align="center" width="90">
+      <a href="#top"><img src="https://cdn.simpleicons.org/typescript/B026FF" width="40" height="40" alt="TypeScript" /></a><br />
+      <sub><b>TypeScript</b></sub>
+    </td>
+    <td align="center" width="90">
+      <a href="#top"><img src="https://cdn.simpleicons.org/supabase/B026FF" width="40" height="40" alt="Supabase" /></a><br />
+      <sub><b>Supabase</b></sub>
+    </td>
+    <td align="center" width="90">
+      <a href="#top"><img src="https://cdn.simpleicons.org/vercel/B026FF" width="40" height="40" alt="Vercel" /></a><br />
+      <sub><b>Vercel</b></sub>
     </td>
   </tr>
 </table>
