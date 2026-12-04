@@ -37,7 +37,11 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 <div align="center">
 
 <details>
-<summary><kbd>🟣 CLICK TO EXPAND 🟣</kbd></summary>
+<summary>
+
+$\color{#B026FF}{\blacklozenge}\ \color{#C084FC}{\mathtt{CLICK\ TO\ EXPAND}}\ \color{#B026FF}{\blacklozenge}$
+
+</summary>
 <br>
 
 | Badge & Certificate | Issued By | Month Issued |
@@ -62,7 +66,11 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 <div align="center">
 
 <details>
-<summary><kbd>🟣 CLICK TO EXPAND 🟣</kbd></summary>
+<summary>
+
+$\color{#B026FF}{\blacklozenge}\ \color{#C084FC}{\mathtt{CLICK\ TO\ EXPAND}}\ \color{#B026FF}{\blacklozenge}$
+
+</summary>
 <br>
 
 | Program Title | Issued By | Month Issued |
@@ -194,5 +202,5 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 <p align="center"><a href="#top"><img src="assets/header-house.svg" alt="Run Away With Me" width="100%" /></a></p>
 
 <p align="center">
-  <a href="#top"><img src="https://raw.githubusercontent.com/HeindrichMacalinao/HeindrichMacalinao/main/city.svg" alt="City Skyline" width="640" /></a>
+  <a href="#top"><img src="https://raw.githubusercontent.com/HeindrichMacalinao/HeindrichMacalinao/main/city.svg" alt="City Skyline" width="100%" /></a>
 </p>
