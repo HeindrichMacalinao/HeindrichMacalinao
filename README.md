@@ -39,7 +39,7 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 <details>
 <summary>
 
-$\color{#B026FF}{\blacklozenge}\ \color{#C084FC}{\mathtt{CLICK\ TO\ EXPAND}}\ \color{#B026FF}{\blacklozenge}$
+$\Large \color{#B026FF}{\blacklozenge}\ \ \color{#C084FC}{\mathbb{C\,L\,I\,C\,K}\ \ \mathbb{T\,O}\ \ \mathbb{E\,X\,P\,A\,N\,D}}\ \ \color{#B026FF}{\blacklozenge}$
 
 </summary>
 <br>
