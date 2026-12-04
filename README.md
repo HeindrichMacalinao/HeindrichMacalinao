@@ -9,6 +9,12 @@ I'm a third-year Computer Science student at New Era University, passionate abou
 Currently a DOST Merit Scholar and Internal Vice President of the Association of Computer Science Students (ACSS). I aim to combine academic growth with leadership, service, and continuous learning—currently picking up Japanese along the way! 
 </p>
 
+## 🌃 City Lights
+
+<p align="center">
+  <img src="./assets/cyberpunk-skyline.svg" alt="A geometric city skyline at night, lit with cyan and magenta windows" width="100%" />
+</p>
+
 <div align="center">
 
 ## 🎓 Education
@@ -71,3 +77,4 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
     height="165"
     alt="GitHub Streak."
   />
+</p>
