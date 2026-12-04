@@ -40,6 +40,10 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 
 <div align="center">
 
+<details>
+<summary><b>[ CLICK TO EXPAND ]</b></summary>
+<br>
+
 | Badge & Certificate | Issued By | Month Issued |
 |:---:|:---:|:---:|
 | [Introduction to Cybersecurity](https://www.credly.com/badges/06aabd62-ddea-4a07-8d36-0c00da428aac/public_url) | Cisco Networking Academy | June 2025 |
@@ -51,6 +55,8 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 | [Computer Hardware Basics](https://www.credly.com/badges/a222c223-44bb-4f09-9910-7852df89d07b/public_url) | Cisco Networking Academy | Aug 2026 |
 | [Introduction to Data Science](https://www.credly.com/badges/f59f941f-9e48-4f68-b666-10878d513208/public_url) | Cisco Networking Academy | Aug 2026 |
 
+</details>
+
 </div>
 
 <br>
@@ -58,6 +64,10 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 <p align="center"><img src="assets/header-seminars.svg" alt="Seminars and Events Attended" width="100%" /></p>
 
 <div align="center">
+
+<details>
+<summary><b>[ CLICK TO EXPAND ]</b></summary>
+<br>
 
 | Program Title | Issued By | Month Issued |
 |:---:|:---:|:---:|
@@ -71,6 +81,8 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 | [Life After Graduation: The Reality No One Talks About](https://drive.google.com/file/d/1ST4TOyYuF5Klm_scmAJ3S9MxjsW-jSIR/view?usp=sharing) | NEU CICS | March 2026 |
 | [Building A Home without Windows: A Student's Guide to Linux](https://drive.google.com/file/d/1GdyRt8MxjSLg2RZZ9cPYYdIkk0LYTCzv/view?usp=sharing) | NEU CICS | March 2026 |
 | [Agentic AI](https://drive.google.com/file/d/1ZGim8S0Aogye0W6WFmmTTZVNcmuGMcVV/view?usp=sharing) | NEU CICS | March 2026 |
+
+</details>
 
 </div>
 
