@@ -9,7 +9,7 @@ I'm a third-year Computer Science student at New Era University, passionate abou
 Currently a DOST Merit Scholar and Internal Vice President of the Association of Computer Science Students (ACSS). I aim to combine academic growth with leadership, service, and continuous learning—currently picking up Japanese along the way! 
 </p>
 
-![City Skyline](./github.svg)
+![City Skyline](https://raw.githubusercontent.com/HeindrichMacalinao/HeindrichMacalinao/main/city.svg)
 
 ## 🎓 Education
 
