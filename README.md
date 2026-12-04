@@ -9,7 +9,7 @@ I'm a third-year Computer Science student at New Era University, passionate abou
 Currently a DOST Merit Scholar and Internal Vice President of the Association of Computer Science Students (ACSS). I aim to combine academic growth with leadership, service, and continuous learning—currently picking up Japanese along the way! 
 </p>
 
-## 🎓 Education
+<img src="assets/header-education.svg" alt="Education" width="100%" />
 
 <div align="center">
 
@@ -21,7 +21,7 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 
 <br>
 
-## 🎖️ Badges & Certifications
+<img src="assets/header-badges.svg" alt="Badges & Certifications" width="100%" />
 
 <div align="center">
 
@@ -40,7 +40,7 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 
 <br>
 
-## 🗣 Seminars & Events Attended 
+<img src="assets/header-seminars.svg" alt="Seminars & Events Attended" width="100%" />
 
 <div align="center">
 
@@ -59,19 +59,65 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 
 </div>
 
-## 🛠️ Tech Stack
-<p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=java,python,kotlin,html,css,androidstudio,vscode,git,github&theme=dark" />
-</p>
+<br>
 
-## 🤝 Connect with Me
+<img src="assets/header-techstack.svg" alt="Tech Stack" width="100%" />
+
+<table align="center">
+  <tr>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/openjdk/B026FF" width="40" height="40" alt="Java" /><br />
+      <sub><b>Java</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/python/B026FF" width="40" height="40" alt="Python" /><br />
+      <sub><b>Python</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/kotlin/B026FF" width="40" height="40" alt="Kotlin" /><br />
+      <sub><b>Kotlin</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/html5/B026FF" width="40" height="40" alt="HTML5" /><br />
+      <sub><b>HTML5</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/css/B026FF" width="40" height="40" alt="CSS" /><br />
+      <sub><b>CSS</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/androidstudio/B026FF" width="40" height="40" alt="Android Studio" /><br />
+      <sub><b>Android Studio</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/visualstudiocode/B026FF" width="40" height="40" alt="VS Code" /><br />
+      <sub><b>VS Code</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/git/B026FF" width="40" height="40" alt="Git" /><br />
+      <sub><b>Git</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/github/B026FF" width="40" height="40" alt="GitHub" /><br />
+      <sub><b>GitHub</b></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<img src="assets/header-connect.svg" alt="Connect with Me" width="100%" />
+
 <div align="center">
 
 [![Gmail](https://go-skill-icons.vercel.app/api/icons?i=gmail&theme=dark)](mailto:heindrich.macalinao@gmail.com)&nbsp;[![GitHub](https://go-skill-icons.vercel.app/api/icons?i=github&theme=dark)](https://github.com/HeindrichMacalinao)&nbsp;[![LinkedIn](https://go-skill-icons.vercel.app/api/icons?i=linkedin&theme=dark)](https://www.linkedin.com/in/heindrichmacalinao)&nbsp;[![Facebook](https://go-skill-icons.vercel.app/api/icons?i=facebook&theme=dark)](https://www.facebook.com/heindrichmcln/)&nbsp;[![Instagram](https://go-skill-icons.vercel.app/api/icons?i=instagram&theme=dark)](https://www.instagram.com/henrikmcln/)
 
 </div>
 
-## 📊 GitHub Stats
+<br>
+
+<img src="assets/header-stats.svg" alt="GitHub Stats" width="100%" />
+
 <p align="center">
   <img
     src="https://streak-stats.demolab.com?user=HeindrichMacalinao&theme=dark&hide_border=false&background=0D0221&border=9D00FF&stroke=4B1D8F&ring=B026FF&fire=FF2BD6&currStreakNum=FFFFFF&sideNums=E9D5FF&currStreakLabel=00F0FF&sideLabels=C084FC&dates=9D7BFF&border_radius=12"
@@ -80,5 +126,8 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
   />
 </p>
 
-## 📊 I Really Want to Stay at Your House
+<br>
+
+<img src="assets/header-house.svg" alt="I Really Want to Stay at Your House" width="100%" />
+
 ![City Skyline](https://raw.githubusercontent.com/HeindrichMacalinao/HeindrichMacalinao/main/city.svg)
