@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" width="900" height="130" role="img" aria-label="Education: College, New Era University (Bachelor of Science in Computer Science), 2024 - Present">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#3B1478"/><stop offset=".5" stop-color="#B026FF"/><stop offset="1" stop-color="#3B1478"/></linearGradient>
+<linearGradient id="h" x1="0" x2="1"><stop offset="0" stop-color="#2D0A5C"/><stop offset=".5" stop-color="#4B1D8F"/><stop offset="1" stop-color="#2D0A5C"/></linearGradient>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="c"><rect x="2" y="2" width="896" height="126" rx="10"/></clipPath>
+</defs>
+<rect x="2" y="2" width="896" height="126" rx="10" fill="#0D0221"/>
+<g clip-path="url(#c)">
+<rect x="2" y="2" width="896" height="42" fill="url(#h)"/>
+<rect x="2" y="44" width="896" height="2" fill="#B026FF" opacity=".8"/>
+<rect x="2" y="62" width="896" height="60" fill="#B026FF" opacity=".06"/>
+<line x1="210" y1="2" x2="210" y2="128" stroke="#4B1D8F" stroke-width="1.5"/>
+<line x1="700" y1="2" x2="700" y2="128" stroke="#4B1D8F" stroke-width="1.5"/>
+<rect x="2" y="2" width="896" height="126" fill="none"/>
+<rect x="2" y="40" width="896" height="3" fill="#E9D5FF" opacity="0"><animate attributeName="y" values="2;125;2" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.12;0" dur="6s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="2" y="2" width="896" height="126" rx="10" fill="none" stroke="url(#g)" stroke-width="2"/>
+<path d="M14 18V10h8M886 18V10h-8M14 112v8h8M886 112v8h-8" stroke="#9D00FF" stroke-width="1.5" fill="none"/>
+<g font-family="'Courier New',monospace" font-size="14" font-weight="bold" letter-spacing="2" fill="#C084FC" text-anchor="middle">
+<text x="106" y="29">GRADE LEVEL</text><text x="455" y="29">INSTITUTION</text><text x="800" y="29">DATE</text></g>
+<g font-family="'Courier New',monospace" font-size="16" text-anchor="middle" fill="#E9D5FF">
+<text x="106" y="89" fill="#B026FF" font-weight="bold" filter="url(#glow)">COLLEGE</text>
+<text x="455" y="82">New Era University</text>
+<text x="455" y="104" font-size="13" fill="#C084FC">Bachelor of Science in Computer Science</text>
+<text x="800" y="89">2024 - Present</text></g>
+</svg>
