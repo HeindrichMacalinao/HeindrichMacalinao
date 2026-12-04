@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">City lights after dark</title>
+  <desc id="desc">A geometric night skyline in deep blue with a few cyan and magenta lights.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101b31"/><stop offset="1" stop-color="#18243a"/></linearGradient></defs>
+  <rect width="1000" height="260" rx="8" fill="url(#sky)"/>
+  <circle cx="786" cy="61" r="24" fill="#d9e8e8" opacity=".88"/><circle cx="795" cy="54" r="23" fill="#101b31"/>
+  <g fill="#dce7f2" opacity=".65"><circle cx="100" cy="44" r="1.5"/><circle cx="224" cy="70" r="1"/><circle cx="350" cy="35" r="1.3"/><circle cx="491" cy="64" r="1"/><circle cx="618" cy="42" r="1.4"/><circle cx="907" cy="91" r="1"/></g>
+  <path d="M0 192h55v-55h39v26h40v-50h44v78h47v-43h49v25h47v-47h44v66h49v-41h45v29h46v-62h52v74h45v-53h45v29h47v-63h48v87h48v-49h47v31h47v-47h46v34h70v99H0Z" fill="#172740" opacity=".82"/>
+  <g fill="#1d304b" stroke="#2b4260">
+    <path d="M22 229v-71h21v-18h40v89z"/><path d="M112 229v-91h18v-20h43v111z"/><path d="M196 229v-60h27v-31h44v91z"/>
+    <path d="M294 229v-76h23v-31h48v107z"/><path d="M383 229v-59h27v-26h48v85z"/><path d="M478 229v-91h22v-21h48v112z"/>
+    <path d="M574 229v-72h22v-25h47v97z"/><path d="M671 229v-96h24v-34h47v130z"/><path d="M771 229v-71h25v-27h43v98z"/>
+    <path d="M865 229v-84h23v-24h47v108z"/><path d="M955 229v-53h21v-20h24v73z"/>
+  </g>
+  <g fill="#6f91a8" opacity=".6">
+    <path d="M35 173h6v8h-6zm18 0h6v8h-6zm-18 17h6v8h-6zm18 0h6v8h-6zm88-33h6v8h-6zm18 0h6v8h-6zm-18 17h6v8h-6zm18 0h6v8h-6zm77 9h6v8h-6zm18 0h6v8h-6zm-18 17h6v8h-6zm18 0h6v8h-6zm81-32h6v8h-6zm18 0h6v8h-6zm-18 17h6v8h-6zm18 0h6v8h-6zm81 16h6v8h-6zm18 0h6v8h-6zm-18 17h6v8h-6zm18 0h6v8h-6zm77-45h6v8h-6zm18 0h6v8h-6zm-18 17h6v8h-6zm18 0h6v8h-6zm78 17h6v8h-6zm18 0h6v8h-6zm-18 17h6v8h-6zm18 0h6v8h-6z"/>
+  </g>
+  <g fill="#62dce8"><rect x="53" y="173" width="6" height="8"/><rect x="146" y="174" width="6" height="8"/><rect x="325" y="168" width="6" height="8"/><rect x="509" y="156" width="6" height="8"/><rect x="703" y="158" width="6" height="8"/><rect x="803" y="177" width="6" height="8"/></g>
+  <g fill="#d881b2"><rect x="35" y="190" width="6" height="8"/><rect x="226" y="183" width="6" height="8"/><rect x="414" y="201" width="6" height="8"/><rect x="605" y="173" width="6" height="8"/><rect x="897" y="166" width="6" height="8"/></g>
+  <path d="M0 229h1000" stroke="#4b6478" stroke-width="2"/><path d="M0 238h1000" stroke="#62dce8" stroke-opacity=".32"/><path d="M0 246h1000" stroke="#d881b2" stroke-opacity=".2"/>
+  <rect y="230" width="1000" height="30" fill="#0c1424" opacity=".72"/>
+</svg>
