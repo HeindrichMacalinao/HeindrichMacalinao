@@ -1,15 +1,30 @@
-<h1 align="center">Hey there, I'm Heindrich !</h1>
+<p align="center">
+  <img src="assets/hero.svg" alt="Heindrich Himmler Macalinao" width="100%" />
+</p>
 
-<h3 align="center">Heindrich Himmler Macalinao</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=B026FF&center=true&vCenter=true&width=720&height=40&lines=AI+Development+%7C+Data+Science+%7C+Machine+Learning;DOST+Merit+Scholar;Internal+VP+%40+ACSS;Currently+learning+Japanese" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CS_STUDENT-NEU-6A0DAD?style=for-the-badge&labelColor=0D0221" alt="CS Student" />
+  <img src="https://img.shields.io/badge/DOST-MERIT_SCHOLAR-9D00FF?style=for-the-badge&labelColor=0D0221" alt="DOST Merit Scholar" />
+  <img src="https://img.shields.io/badge/ACSS-INTERNAL_VP-B026FF?style=for-the-badge&labelColor=0D0221" alt="ACSS Internal VP" />
+</p>
+
 <p align="center">
 I'm a third-year Computer Science student at New Era University, passionate about AI development, data science, and machine learning.
 </p>
 
 <p align="center">
-Currently a DOST Merit Scholar and Internal Vice President of the Association of Computer Science Students (ACSS). I aim to combine academic growth with leadership, service, and continuous learning—currently picking up Japanese along the way! 
+Currently a DOST Merit Scholar and Internal Vice President of the Association of Computer Science Students (ACSS). I aim to combine academic growth with leadership, service, and continuous learning, currently picking up Japanese along the way!
 </p>
 
-<img src="assets/header-education.svg" alt="Education" width="100%" />
+<p align="center">
+  <img src="assets/terminal.svg" alt="neofetch-style profile card" width="860" />
+</p>
+
+<p align="center"><img src="assets/header-education.svg" alt="Education" width="100%" /></p>
 
 <div align="center">
 
@@ -21,7 +36,7 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 
 <br>
 
-<img src="assets/header-badges.svg" alt="Badges & Certifications" width="100%" />
+<p align="center"><img src="assets/header-badges.svg" alt="Badges and Certifications" width="100%" /></p>
 
 <div align="center">
 
@@ -40,7 +55,7 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 
 <br>
 
-<img src="assets/header-seminars.svg" alt="Seminars & Events Attended" width="100%" />
+<p align="center"><img src="assets/header-seminars.svg" alt="Seminars and Events Attended" width="100%" /></p>
 
 <div align="center">
 
@@ -61,7 +76,7 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 
 <br>
 
-<img src="assets/header-techstack.svg" alt="Tech Stack" width="100%" />
+<p align="center"><img src="assets/header-techstack.svg" alt="Tech Stack" width="100%" /></p>
 
 <table align="center">
   <tr>
@@ -90,7 +105,7 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
       <sub><b>Android Studio</b></sub>
     </td>
     <td align="center" width="90">
-      <img src="https://cdn.simpleicons.org/visualstudiocode/B026FF" width="40" height="40" alt="VS Code" /><br />
+      <img src="assets/icons/vscode.svg" width="40" height="40" alt="VS Code" /><br />
       <sub><b>VS Code</b></sub>
     </td>
     <td align="center" width="90">
@@ -106,28 +121,70 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 
 <br>
 
-<img src="assets/header-connect.svg" alt="Connect with Me" width="100%" />
+<p align="center"><img src="assets/header-exploring.svg" alt="Currently Exploring" width="100%" /></p>
 
-<div align="center">
-
-[![Gmail](https://go-skill-icons.vercel.app/api/icons?i=gmail&theme=dark)](mailto:heindrich.macalinao@gmail.com)&nbsp;[![GitHub](https://go-skill-icons.vercel.app/api/icons?i=github&theme=dark)](https://github.com/HeindrichMacalinao)&nbsp;[![LinkedIn](https://go-skill-icons.vercel.app/api/icons?i=linkedin&theme=dark)](https://www.linkedin.com/in/heindrichmacalinao)&nbsp;[![Facebook](https://go-skill-icons.vercel.app/api/icons?i=facebook&theme=dark)](https://www.facebook.com/heindrichmcln/)&nbsp;[![Instagram](https://go-skill-icons.vercel.app/api/icons?i=instagram&theme=dark)](https://www.instagram.com/henrikmcln/)
-
-</div>
+<!-- Edit this list to match what you're actually learning -->
+<table align="center">
+  <tr>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/pandas/B026FF" width="40" height="40" alt="Pandas" /><br />
+      <sub><b>Pandas</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/numpy/B026FF" width="40" height="40" alt="NumPy" /><br />
+      <sub><b>NumPy</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/scikitlearn/B026FF" width="40" height="40" alt="scikit-learn" /><br />
+      <sub><b>scikit-learn</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/pytorch/B026FF" width="40" height="40" alt="PyTorch" /><br />
+      <sub><b>PyTorch</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/jupyter/B026FF" width="40" height="40" alt="Jupyter" /><br />
+      <sub><b>Jupyter</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/oracle/B026FF" width="40" height="40" alt="Oracle Cloud" /><br />
+      <sub><b>Oracle Cloud</b></sub>
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.simpleicons.org/googlegemini/B026FF" width="40" height="40" alt="Gemini" /><br />
+      <sub><b>Gemini</b></sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
-<img src="assets/header-stats.svg" alt="GitHub Stats" width="100%" />
+<p align="center"><img src="assets/header-connect.svg" alt="Connect with Me" width="100%" /></p>
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=HeindrichMacalinao&theme=dark&hide_border=false&background=0D0221&border=9D00FF&stroke=4B1D8F&ring=B026FF&fire=FF2BD6&currStreakNum=FFFFFF&sideNums=E9D5FF&currStreakLabel=00F0FF&sideLabels=C084FC&dates=9D7BFF&border_radius=12"
-    height="165"
-    alt="GitHub Streak."
-  />
+<a href="mailto:heindrich.macalinao@gmail.com"><img src="https://img.shields.io/badge/GMAIL-6A0DAD?style=for-the-badge&labelColor=0D0221&color=6A0DAD" alt="GMAIL" /></a>&nbsp;<a href="https://github.com/HeindrichMacalinao"><img src="https://img.shields.io/badge/GITHUB-7B2FF7?style=for-the-badge&labelColor=0D0221&color=7B2FF7" alt="GITHUB" /></a>&nbsp;<a href="https://www.linkedin.com/in/heindrichmacalinao"><img src="https://img.shields.io/badge/LINKEDIN-9D00FF?style=for-the-badge&labelColor=0D0221&color=9D00FF" alt="LINKEDIN" /></a>&nbsp;<a href="https://www.facebook.com/heindrichmcln/"><img src="https://img.shields.io/badge/FACEBOOK-B026FF?style=for-the-badge&labelColor=0D0221&color=B026FF" alt="FACEBOOK" /></a>&nbsp;<a href="https://www.instagram.com/henrikmcln/"><img src="https://img.shields.io/badge/INSTAGRAM-C084FC?style=for-the-badge&labelColor=0D0221&color=C084FC" alt="INSTAGRAM" /></a>
 </p>
 
 <br>
 
-<img src="assets/header-house.svg" alt="I Really Want to Stay at Your House" width="100%" />
+<p align="center"><img src="assets/header-stats.svg" alt="GitHub Stats" width="100%" /></p>
 
-![City Skyline](https://raw.githubusercontent.com/HeindrichMacalinao/HeindrichMacalinao/main/city.svg)
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=HeindrichMacalinao&theme=dark&hide_border=false&background=0D0221&border=9D00FF&stroke=4B1D8F&ring=B026FF&fire=FF2BD6&currStreakNum=FFFFFF&sideNums=E9D5FF&currStreakLabel=C084FC&dates=9D7BFF&sideLabels=C084FC&border_radius=12"
+    height="165"
+    alt="GitHub Streak"
+  />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=HeindrichMacalinao&label=PROFILE+VIEWS&color=9D00FF&style=for-the-badge&labelColor=0D0221" alt="Profile views" />
+</p>
+
+<br>
+
+<p align="center"><img src="assets/header-house.svg" alt="Run Away With Me" width="100%" /></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HeindrichMacalinao/HeindrichMacalinao/main/city.svg" alt="City Skyline" width="100%" />
+</p>
