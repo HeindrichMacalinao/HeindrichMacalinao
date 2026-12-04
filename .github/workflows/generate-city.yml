@@ -19,7 +19,7 @@ jobs:
         uses: Haruko386-UnOffical/github-city@main
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          theme: github 
+          theme: cyberpunk
 
       - name: Commit and Push
         run: |
