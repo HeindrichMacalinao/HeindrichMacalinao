@@ -26,13 +26,9 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 
 <p align="center"><img src="assets/header-education.svg" alt="Education" width="100%" /></p>
 
-<div align="center">
-
-| Grade Level | Institution | Date |
-|:---:|:---:|:---:|
-| College | New Era University (Bachelor of Science in Computer Science) | 2024 - Present |
-
-</div>
+<p align="center">
+  <img src="assets/education.svg" alt="Education: College, New Era University (Bachelor of Science in Computer Science), 2024 - Present" width="100%" />
+</p>
 
 <br>
 
@@ -41,7 +37,7 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 <div align="center">
 
 <details>
-<summary><b>[ CLICK TO EXPAND ]</b></summary>
+<summary><img src="assets/expand.svg" alt="Click to expand" width="420" /></summary>
 <br>
 
 | Badge & Certificate | Issued By | Month Issued |
@@ -66,7 +62,7 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 <div align="center">
 
 <details>
-<summary><b>[ CLICK TO EXPAND ]</b></summary>
+<summary><img src="assets/expand.svg" alt="Click to expand" width="420" /></summary>
 <br>
 
 | Program Title | Issued By | Month Issued |
