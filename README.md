@@ -34,61 +34,17 @@ Currently a DOST Merit Scholar and Internal Vice President of the Association of
 
 <p align="center"><a href="#top"><img src="assets/header-badges.svg" alt="Badges and Certifications" width="100%" /></a></p>
 
-<div align="center">
-
-<details>
-<summary>
-
-$\Large \color{#B026FF}{\blacklozenge}\ \ \color{#C084FC}{\mathbb{C\,L\,I\,C\,K}\ \ \mathbb{T\,O}\ \ \mathbb{E\,X\,P\,A\,N\,D}}\ \ \color{#B026FF}{\blacklozenge}$
-
-</summary>
-<br>
-
-| Badge & Certificate | Issued By | Month Issued |
-|:---:|:---:|:---:|
-| [Introduction to Cybersecurity](https://www.credly.com/badges/06aabd62-ddea-4a07-8d36-0c00da428aac/public_url) | Cisco Networking Academy | June 2025 |
-| [SQL Database 101](https://courses.cognitiveclass.ai/certificates/219090d71d9d43b584d6f7ce2a80525d) | Cognitive Class (IBM) | Nov 2025 |
-| [OCI 2025 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=23D4F165705FF700903A2CFAC4D31AE2222666068F52A05FD3A174DB4F4C0F33) | Oracle University | Dec 2025 |
-| [Oracle Data Platform 2025 Certified Foundations](https://catalog-education.oracle.com/ords/certview/sharebadge?id=F87ED264F34C7F35A8802AC44CBDBBBC76B4CBF16D5B2EA0702C64B65B5CB067) | Oracle University | Dec 2025 |
-| [OCI 2025 Certified AI Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=0E2881D57AE98A4E760BC1BC4B8687EFE062705B0C4123A23A1BE2D9C12237C6) | Oracle University | Dec 2025 |
-| [Gemini Certified University Student](https://edu.google.accredible.com/967265f1-0ab1-44f8-8cda-e81c9947427c#acc.G2kZPAac) | Google | Jan 2026 |
-| [Computer Hardware Basics](https://www.credly.com/badges/a222c223-44bb-4f09-9910-7852df89d07b/public_url) | Cisco Networking Academy | Aug 2026 |
-| [Introduction to Data Science](https://www.credly.com/badges/f59f941f-9e48-4f68-b666-10878d513208/public_url) | Cisco Networking Academy | Aug 2026 |
-
-</details>
-
-</div>
+<p align="center">
+  <a href="CERTIFICATIONS.md"><img src="assets/btn-badges.svg" alt="Open certifications" width="460" /></a>
+</p>
 
 <br>
 
 <p align="center"><a href="#top"><img src="assets/header-seminars.svg" alt="Seminars and Events Attended" width="100%" /></a></p>
 
-<div align="center">
-
-<details>
-<summary>
-
-$\color{#B026FF}{\blacklozenge}\ \color{#C084FC}{\mathtt{CLICK\ TO\ EXPAND}}\ \color{#B026FF}{\blacklozenge}$
-
-</summary>
-<br>
-
-| Program Title | Issued By | Month Issued |
-|:---:|:---:|:---:|
-| [Push4Science](https://drive.google.com/file/d/1P81Kqp9rXf1Rorzjc7o-jXZZA7jubCKR/view?usp=sharing) | DOST | Nov 2023 |
-| [Agile Testing in Action](https://drive.google.com/file/d/1YFVKQpvud6mukoPBfZvKci2zGROE7Fll/view?usp=sharing) | NEU CICS | March 2025 |
-| [Software Development and Design Thinking](https://drive.google.com/file/d/187WEsMUml6yNTCPm9kpvYoWAu2xi_ZLG/view?usp=sharing) | DICT | June 2025 |
-| [Digital Citizenship Training](https://drive.google.com/file/d/1htrulHSI_eFtTzknpG4zb1NvXHFyTnEU/view?usp=sharing) | DICT | June 2025 |
-| [UI and UX Design](https://drive.google.com/file/d/18grJQEmh3J8UzsxpJF9E_cKGR-r2egj-/view?usp=sharing) | DICT | June 2025 |
-| [SENPAI 3.0](https://drive.google.com/file/d/1GypgUlhsuNBM1qYf0eVtU3UBiG6Yn1qM/view?usp=sharing) | NEU ACSS | February 2026 |
-| [Basics of Cloud Technology and Data Security on the Cloud](https://drive.google.com/file/d/1uIJHFrV77OZyhTUtGvVxXOSEXGaY_HbI/view?usp=sharing) | NEU CICS | March 2026 |
-| [Life After Graduation: The Reality No One Talks About](https://drive.google.com/file/d/1ST4TOyYuF5Klm_scmAJ3S9MxjsW-jSIR/view?usp=sharing) | NEU CICS | March 2026 |
-| [Building A Home without Windows: A Student's Guide to Linux](https://drive.google.com/file/d/1GdyRt8MxjSLg2RZZ9cPYYdIkk0LYTCzv/view?usp=sharing) | NEU CICS | March 2026 |
-| [Agentic AI](https://drive.google.com/file/d/1ZGim8S0Aogye0W6WFmmTTZVNcmuGMcVV/view?usp=sharing) | NEU CICS | March 2026 |
-
-</details>
-
-</div>
+<p align="center">
+  <a href="SEMINARS.md"><img src="assets/btn-seminars.svg" alt="Open seminars log" width="460" /></a>
+</p>
 
 <br>
 
