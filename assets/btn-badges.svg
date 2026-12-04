@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 60" width="460" height="60">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6A0DAD"/><stop offset=".5" stop-color="#C084FC"/><stop offset="1" stop-color="#6A0DAD"/></linearGradient>
+<linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#1E0A3C"/><stop offset=".5" stop-color="#3B1478"/><stop offset="1" stop-color="#1E0A3C"/></linearGradient>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#F3E8FF"/><stop offset="1" stop-color="#C084FC"/></linearGradient>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="c"><path d="M18 4H456V42l-14 14H4V18z"/></clipPath>
+</defs>
+<path d="M18 4H456V42l-14 14H4V18z" fill="url(#f)" stroke="url(#g)" stroke-width="2.5"><animate attributeName="stroke-opacity" values="1;.5;1" dur="2.6s" repeatCount="indefinite"/></path>
+<g clip-path="url(#c)"><rect x="-80" y="0" width="60" height="60" fill="#E9D5FF" opacity=".15" transform="skewX(-20)"><animate attributeName="x" values="-80;540" dur="3.4s" repeatCount="indefinite"/></rect></g>
+<path d="M430 12h16v-0" stroke="none"/>
+<text x="40" y="38" font-family="'Courier New',monospace" font-size="22" fill="#B026FF" filter="url(#glow)">&#9654;</text>
+<text x="230.0" y="37" text-anchor="middle" font-family="'Courier New',monospace" font-size="21" font-weight="bold" letter-spacing="4" fill="url(#t)" filter="url(#glow)">OPEN CERTIFICATIONS</text>
+<text x="420" y="38" text-anchor="end" font-family="'Courier New',monospace" font-size="22" fill="#B026FF" filter="url(#glow)">&#9670;</text>
+</svg>
